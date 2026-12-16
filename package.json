@@ -1,0 +1,23 @@
+{
+  "name": "legalmomo-mcp",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) client/bridge for Legal Momo Nederlands Recht (984.000+ Dutch court rulings & CC-BY 4.0 datasets).",
+  "type": "module",
+  "bin": {
+    "legalmomo-mcp": "./index.js"
+  },
+  "homepage": "https://www.legalmomo.nl/open-data/#mcp",
+  "license": "MIT",
+  "author": "Legal Momo (Cognita Innovative Solutions B.V.) <albert@legalmomo.nl>",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "dutch-law",
+    "rechtspraak",
+    "ecli",
+    "legalmomo"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

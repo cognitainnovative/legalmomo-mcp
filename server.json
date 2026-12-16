@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "nl.legalmomo/nederlands-recht",
+  "description": "Doorzoek 984,681 Nederlandse rechterlijke uitspraken (Rechtspraak.nl) en 33 open CC-BY 4.0 datasets via Legal Momo.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.legalmomo.nl/open-data/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.legalmomo.nl/mcp"
+    }
+  ]
+}
